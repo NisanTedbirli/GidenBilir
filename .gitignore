@@ -1,0 +1,25 @@
+# .NET / Backend
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+publish/
+logs/
+
+# Node / React Native
+node_modules/
+dist/
+.expo/
+*.tsbuildinfo
+
+# WebView2 cache
+WebView2Data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vs/
+*.user
